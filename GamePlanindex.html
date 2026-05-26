@@ -1,0 +1,97 @@
+<div id="swc-flipbook" style="font-family:sans-serif;max-width:800px;margin:0 auto"></div>
+<script>
+(function(){
+  var SLIDES = [
+    'https://tabcorp.my.salesforce.com/sfc/p/28000000L5Yi/a/OY000002oYWn/i4rJ_R_LQINxbAfd55.SpkUnSY2R.nLMzVDWJSr2g5w','https://tabcorp.my.salesforce.com/sfc/p/28000000L5Yi/a/OY000002oYbd/Z8p_vYSyyw8_8lodfhs7x3BVaVMz86FjsdokeaYNQrI','https://tabcorp.my.salesforce.com/sfc/p/28000000L5Yi/a/OY000002oYdF/uOvQfTKjD6nWzw7KEJUulR3FcF93YNVV2zKS0gu7c0A','https://tabcorp.my.salesforce.com/sfc/p/28000000L5Yi/a/OY000002oYgT/ZsHKuBa0X0iiMCrpJbL1U307y0_VWZ2vyV5oXJTxuZw','https://tabcorp.my.salesforce.com/sfc/p/28000000L5Yi/a/OY000002oYi5/Evpp1NKdjvcq4drq2o3ldvsIxBchNn5skNxRK0rl9og','https://tabcorp.my.salesforce.com/sfc/p/28000000L5Yi/a/OY000002oYjh/Vk0xEgsHkxErHBpZQsZBJ3atUTees2Sk7Zci882frkc','https://tabcorp.my.salesforce.com/sfc/p/28000000L5Yi/a/OY000002oYlJ/9C25BlrGvi7dBq4XtSS50i196GB4DiCVXTciCc.RdPo','https://tabcorp.my.salesforce.com/sfc/p/28000000L5Yi/a/OY000002oYtN/2OXA6NuGvVh2ncs64ci3CiGa1bb.pGjhuYDB3SyWR2E','https://tabcorp.my.salesforce.com/sfc/p/28000000L5Yi/a/OY000002oYyD/kSVFnTOB2Lvbq6djT_zxt7vLbfzPHoLqS.R4olAkqFI','https://tabcorp.my.salesforce.com/sfc/p/28000000L5Yi/a/OY000002oZ33/VBgncBexfAFm2esYaPtmYUQfE9Qgz_bi.3HuhyWPvmw','https://tabcorp.my.salesforce.com/sfc/p/28000000L5Yi/a/OY000002oZ6H/_IrcUYyZNZuUcy67buxaHhK4VALZwJUmBp3vPbcGdd8','https://tabcorp.my.salesforce.com/sfc/p/28000000L5Yi/a/OY000002oZB7/O.jVGvqd6ykrjLlxCS9ZKOs.hY1b99HnWzXM.RRHUMs','https://tabcorp.my.salesforce.com/sfc/p/28000000L5Yi/a/OY000002oZEL/e85ArNTZkdRSXBRR3q6R3UercuSE4A8ZDQddW08HWpQ','https://tabcorp.my.salesforce.com/sfc/p/28000000L5Yi/a/OY000002oZFx/L38g4HdjKCmY8it806QFsftFRYrD_Vhd.DSYFofP8Mw','https://tabcorp.my.salesforce.com/sfc/p/28000000L5Yi/a/OY000002oZHZ/KH.bn8.NNZZWuJQZ6AtAVB_hfRhTigwdxksTxfcDNws','https://tabcorp.my.salesforce.com/sfc/p/28000000L5Yi/a/OY000002oZJB/XzFlvWGNit8JGsSRqB_2OEiHTaavo.6qib3W3JVUQpM','https://tabcorp.my.salesforce.com/sfc/p/28000000L5Yi/a/OY000002oZKn/szYYfvMFS2QYaM2qw5B1FMIM9SioRuU0jqKVGcBYtw0','https://tabcorp.my.salesforce.com/sfc/p/28000000L5Yi/a/OY000002oZMP/VAsxWXkcLcLqzB6DHk3Jh_V2MlBsNGUi9fLV36hnTuc','https://tabcorp.my.salesforce.com/sfc/p/28000000L5Yi/a/OY000002oZO1/k8g9cGlb065FvKP3ajuliV0Cds5THlxVu5uIC8wVx9Y','https://tabcorp.my.salesforce.com/sfc/p/28000000L5Yi/a/OY000002oZPd/4mpoZ_NXtifVKGJ7zJHhfhHrBG.H1NE_WUKExvock_c','https://tabcorp.my.salesforce.com/sfc/p/28000000L5Yi/a/OY000002oZRF/6.oTIRNSo0W3hiSRIZJRjsa4yoNNnrQu9kwMVP9l6nI','https://tabcorp.my.salesforce.com/sfc/p/28000000L5Yi/a/OY000002oZSr/lcaTnPktvOXSxOQifx6ZogSBIvto.5yQdOqVZAfGrgM','https://tabcorp.my.salesforce.com/sfc/p/28000000L5Yi/a/OY000002oZUT/dp3T4no6aFLkJtM1GYEWyMmqhkth_g3jjC8dsV6TVYE','https://tabcorp.my.salesforce.com/sfc/p/28000000L5Yi/a/OY000002oZXh/EZRsMvIVcyK62XZsvqTjUQo6UKMv.htSWfEhN8_EJcE','https://tabcorp.my.salesforce.com/sfc/p/28000000L5Yi/a/OY000002oZZJ/ZSzH_r4egGVnykz7GWWjF36jn_0WNhsr8K78Yt3yAeg','https://tabcorp.my.salesforce.com/sfc/p/28000000L5Yi/a/OY000002oZav/aduFxggmTy57K9r1l.gvD8.zMqM6adj425AqPFOeqiA','https://tabcorp.my.salesforce.com/sfc/p/28000000L5Yi/a/OY000002oZcX/A6xc6nTVkaQdpQtd4ArbfE2W3Eu2oxst40iXoc4rH40','https://tabcorp.my.salesforce.com/sfc/p/28000000L5Yi/a/OY000002oZe9/LNytC5azIKRnhVBTW4UatDMk.Aaz0fHx9.g1LsYlFGg','https://tabcorp.my.salesforce.com/sfc/p/28000000L5Yi/a/OY000002oZfl/g6LAXjWU.iOb6ZGhzZLOyXwLsK8Yc1LlSvB5ha6lCGw','https://tabcorp.my.salesforce.com/sfc/p/28000000L5Yi/a/OY000002oZhN/ksFS7RgnaklUCFkuHYxPPcITbOr6yW6c_L5NeUKpVsg','https://tabcorp.my.salesforce.com/sfc/p/28000000L5Yi/a/OY000002oZiz/_sMghDM1UeAJp1BYvKPGGWWnJMN_C.xcrl44ZJZmuFk','https://tabcorp.my.salesforce.com/sfc/p/28000000L5Yi/a/OY000002oZkb/jMJXckzCp_xf69K.8ng2vizv3Wf8FfLlqsv_4PlT2TE','https://tabcorp.my.salesforce.com/sfc/p/28000000L5Yi/a/OY000002oZmD/clsaDIBo5OHjvVZ4EG73_bOODlSkA6P3juL5nTCFDeo','https://tabcorp.my.salesforce.com/sfc/p/28000000L5Yi/a/OY000002oZnp/VqnnnKdLxPSE0MLfG2CScREJ8D9dW15AFIBP_G2pu1E','https://tabcorp.my.salesforce.com/sfc/p/28000000L5Yi/a/OY000002oZpR/wMF09UhN6ptP5ra.PWqz5_HFY0vU83cKY3IGAmhqKqs','https://tabcorp.my.salesforce.com/sfc/p/28000000L5Yi/a/OY000002oZO2/DndqXGAvN4pjV3cq3Z3qDNM7W0fxNPSW2rBhawjk5Mc','https://tabcorp.my.salesforce.com/sfc/p/28000000L5Yi/a/OY000002oZr3/L70yUVXHsYrpznCEQ3CetD0WKYe5QXO3jAkw85QTYwY','https://tabcorp.my.salesforce.com/sfc/p/28000000L5Yi/a/OY000002oZuH/6W3kHZojI5LZFw0JRQSLRy8OvK16sAQj7FXEtg.HjkQ',
+  ];
+  var PDF_URL = 'https://tabcorp.my.salesforce.com/sfc/p/28000000L5Yi/a/OY000002oXhB/iBUfByba8t5sqUqPWhC6YX99GR1YjzD2QBSi2UUIigQ';
+  var spread=0, animating=false;
+  var total=SLIDES.length, spreads=Math.ceil(total/2);
+  var el=document.getElementById('swc-flipbook');
+
+  var css = '<style>' +
+    '.sfb-stage{background:#f0ede8;border-radius:10px;padding:1.5rem 1rem;display:flex;flex-direction:column;align-items:center;gap:1rem}' +
+    '.sfb-book{position:relative;width:100%;max-width:660px;height:400px;perspective:2000px;display:flex;align-items:center}' +
+    '.sfb-left,.sfb-right{width:50%;height:100%;overflow:hidden;background:#fff}' +
+    '.sfb-left{border-radius:4px 0 0 4px;border:1px solid #d1cdc7;border-right:none;cursor:pointer}' +
+    '.sfb-right{border-radius:0 4px 4px 0;border:1px solid #d1cdc7;border-left:none;cursor:pointer}' +
+    '.sfb-spine{width:3px;background:#d1cdc7;align-self:stretch;flex-shrink:0}' +
+    '.sfb-left img,.sfb-right img{width:100%;height:100%;object-fit:contain}' +
+    '.sfb-ph{width:100%;height:100%;display:flex;align-items:center;justify-content:center;font-size:28px;color:#ddd;font-weight:500}' +
+    '.sfb-overlay{position:absolute;top:0;height:100%;width:50%;transform-style:preserve-3d;pointer-events:none;z-index:10;display:none}' +
+    '.sfb-of,.sfb-ob{position:absolute;inset:0;backface-visibility:hidden;background:#fff;border:1px solid #d1cdc7;overflow:hidden}' +
+    '.sfb-ob{transform:rotateY(180deg)}' +
+    '.sfb-of img,.sfb-ob img{width:100%;height:100%;object-fit:contain}' +
+    '@keyframes sfbFwd{0%{transform:rotateY(0)}100%{transform:rotateY(-180deg)}}' +
+    '@keyframes sfbBk{0%{transform:rotateY(-180deg)}100%{transform:rotateY(0)}}' +
+    '.sfb-controls{display:flex;align-items:center;gap:12px}' +
+    '.sfb-btn{background:#fff;border:1px solid #d1cdc7;border-radius:6px;padding:7px 18px;font-size:13px;cursor:pointer}' +
+    '.sfb-btn:disabled{opacity:.3;cursor:not-allowed}' +
+    '.sfb-ctr{font-size:13px;color:#6b7280;min-width:90px;text-align:center}' +
+    '.sfb-prog{width:100%;max-width:660px;height:2px;background:#d1cdc7;border-radius:2px;overflow:hidden}' +
+    '.sfb-fill{height:2px;background:#6b6560;border-radius:2px;transition:width .4s}' +
+    '.sfb-dl{font-size:13px;color:#374151;text-decoration:none;border:1px solid #d1cdc7;border-radius:6px;padding:6px 14px;background:#fff;display:inline-flex;align-items:center;gap:5px}' +
+    '</style>';
+
+  el.innerHTML = css +
+    '<div style="text-align:center;margin-bottom:1rem">' +
+    '<div style="font-size:17px;font-weight:500;color:#1f2937">SWC26 Game Plan</div>' +
+    '<div style="font-size:12px;color:#9ca3af;margin-top:3px">Click the page edges or use arrows to flip</div></div>' +
+    '<div class="sfb-stage">' +
+    '<div class="sfb-book" id="sfb-book">' +
+    '<div class="sfb-left" id="sfb-l" onclick="sfbNav(-1)"><div id="sfb-lc"></div></div>' +
+    '<div class="sfb-spine"></div>' +
+    '<div class="sfb-right" id="sfb-r" onclick="sfbNav(1)"><div id="sfb-rc"></div></div>' +
+    '<div class="sfb-overlay" id="sfb-ov"><div class="sfb-of" id="sfb-of"></div><div class="sfb-ob" id="sfb-ob"></div></div>' +
+    '</div>' +
+    '<div class="sfb-controls">' +
+    '<button class="sfb-btn" id="sfb-prev" onclick="sfbNav(-1)" disabled>&#8592; Prev</button>' +
+    '<span class="sfb-ctr" id="sfb-ctr">Pages 1 – 2</span>' +
+    '<button class="sfb-btn" id="sfb-next" onclick="sfbNav(1)">Next &#8594;</button>' +
+    '</div>' +
+    '<div class="sfb-prog"><div class="sfb-fill" id="sfb-fill" style="width:5%"></div></div>' +
+    '<a class="sfb-dl" href="'+PDF_URL+'" target="_blank">&#8595; Download PDF</a>' +
+    '</div>';
+
+  function img(n){ return n<=total?'<img src="'+SLIDES[n-1]+'" alt="Slide '+n+'">':'<div class="sfb-ph">&#8203;</div>'; }
+  function render(s){
+    var lp=s*2+1, rp=s*2+2;
+    document.getElementById('sfb-lc').innerHTML=img(lp);
+    document.getElementById('sfb-rc').innerHTML=rp<=total?img(rp):'<div class="sfb-ph">End</div>';
+    document.getElementById('sfb-ctr').textContent=rp<=total?'Pages '+lp+' \u2013 '+Math.min(rp,total):'Page '+lp;
+    document.getElementById('sfb-prev').disabled=s===0;
+    document.getElementById('sfb-next').disabled=s>=spreads-1;
+    document.getElementById('sfb-fill').style.width=Math.round(((s+1)/spreads)*100)+'%';
+  }
+
+  window.sfbNav=function(dir){
+    if(animating)return;
+    var next=spread+dir;
+    if(next<0||next>=spreads)return;
+    animating=true;
+    var ov=document.getElementById('sfb-ov');
+    var of=document.getElementById('sfb-of');
+    var ob=document.getElementById('sfb-ob');
+    if(dir===1){
+      of.innerHTML=img(spread*2+2);
+      ob.innerHTML=img(next*2+1);
+      ov.style.left='50%';ov.style.transformOrigin='left center';
+      ov.style.display='block';
+      ov.style.animation='sfbFwd .55s cubic-bezier(.645,.045,.355,1) forwards';
+    } else {
+      of.innerHTML=img(spread*2+1);
+      ob.innerHTML=img(next*2+2);
+      ov.style.left='0';ov.style.transformOrigin='right center';
+      ov.style.display='block';
+      ov.style.animation='sfbBk .55s cubic-bezier(.645,.045,.355,1) forwards';
+    }
+    setTimeout(function(){
+      spread=next;render(spread);
+      ov.style.display='none';ov.style.animation='';
+      animating=false;
+    },560);
+  };
+
+  render(0);
+})();
+</script>
